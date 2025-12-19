@@ -1,0 +1,18 @@
+{
+  "randomize_order": true,
+  "global_delay_seconds": [10, 30],
+  "wallet_delay_seconds": [10, 120],
+  "mosaic": {
+    "enabled": true,
+    "swap_percent": 1,
+    "swap_count": 1,
+    "delay_seconds": [5, 15],
+    "retry_count": 3
+  },
+  "interest_protocol": {
+    "enabled": true,
+    "claim_count": 1,
+    "delay_seconds": [5, 15],
+    "retry_count": 3
+  }
+}
