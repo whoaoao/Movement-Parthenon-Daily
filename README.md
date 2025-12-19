@@ -31,6 +31,10 @@ Automated daily task execution tool for Movement Network. Performs transactions 
 - Proxy support for enhanced privacy and security
 - Automatic private key formatting (AIP-80 standard)
 
+### Upcoming Features
+- **Daily Check-in**: Automated daily check-in functionality
+- **Task Verification**: Automatic verification of completed tasks on Parthenon website
+
 ## Quick Start
 
 1. **Install Node.js** (if not already installed):
@@ -99,6 +103,10 @@ See `CONFIG_README.md` for detailed configuration options.
 - Интеграция с mainnet Movement Network
 - Поддержка прокси для повышения приватности и безопасности
 - Автоматическое форматирование приватных ключей (стандарт AIP-80)
+
+### Планируемые функции
+- **Ежедневный чек-ин**: Автоматическая функция ежедневного чек-ина
+- **Верификация заданий**: Автоматическая верификация выполненных заданий на сайте Parthenon
 
 ## Быстрый старт
 
